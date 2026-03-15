@@ -1,0 +1,10 @@
+.env
+spotify.env
+.spotify_cache
+.spotify_cache_test
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+.pytest_cache/
+.DS_Store
